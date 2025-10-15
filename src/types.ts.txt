@@ -1,0 +1,13 @@
+export type Item = {
+  id: string;
+  warengruppe: string | null;
+  artikel: string | null;
+  name: string | null;
+  ort: string | null;
+  bestand: number | null;
+  einheit: string | null;
+  barcode: string | null;
+  mindestbestand: number | null;
+  created_at?: string;
+};
+
